@@ -1,10 +1,5 @@
----
 
-📘 VAPT LAB – EXECUTION MANUAL
-
----
-
-1. Hydra Password Cracking
+6.Hydra Password Cracking
 
 Start VMs
 
@@ -58,7 +53,7 @@ hydra -L users.txt -P unix_passwords.txt 192.168.45.139 ftp
 
 ---
 
-2. DoS using Hping3
+7. DoS using Hping3
 
 Start VMs
 
@@ -101,7 +96,7 @@ sudo hping3 -S --flood -p 80 192.168.62.129
 
 ---
 
-3. Snort IDS Detection
+8. Snort IDS Detection
 
 Start VMs
 
@@ -167,7 +162,7 @@ ssh ubuntu@192.168.111.133
 
 ---
 
-✅ Save in Ubuntu
+
 
 nano vapt_manual.txt
 
@@ -178,9 +173,4 @@ CTRL + X
 
 ---
 
-This version is exactly what you asked: ✔ No theory
-✔ No extra explanation
-✔ Only commands + minimal steps
-✔ Anyone can run directly
 
----
